@@ -1,70 +1,25 @@
-<h2 align="left">👋 Hey, I'm Yousef Eltalyawy</h2>
-<h3 align="left">Full-Stack Developer & Designer · Giza, Egypt</h3>
+# talyawy
 
-###
+self-taught full-stack developer and designer in giza, egypt. i build tools i actually want to use, then obsess over how they look until they feel right.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=for-the-badge" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=for-the-badge" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white&style=for-the-badge" height="30" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=black&style=for-the-badge" height="30" alt="supabase logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white&style=for-the-badge" height="30" alt="figma logo"  />
-</div>
+most of my projects start the same way: i had something specific in my head and couldn't find it anywhere, so i built it.
 
-###
+## projects
 
-### 👨‍💻 Who Am I?
+- **[Mirage](https://github.com/YoussefEltalyawy/mirage-browser)**: native windows browser written in rust on webview2. arc-inspired spaces, built-in pdf viewer, password vault and an agent bridge. no electron, no tauri.
+- **[YEX](https://github.com/YoussefEltalyawy/Yex)**: local-first study dashboard i use daily: lessons, wrong-answer review, flashcards, focus timer and arabic RTL notes. tauri desktop + swiftui ios.
+- **[Project IB](https://github.com/YoussefEltalyawy/Project-IB)**: my real desk in giza rebuilt as a 3d room you can explore. blender, react three fiber and next.js, with a journal, vision board and a speedcube you can actually turn. live at [project-ib-phi.vercel.app](https://project-ib-phi.vercel.app).
+- **[Salty](https://github.com/YoussefEltalyawy/saltyV2)**: headless storefront for a fashion brand, shopify hydrogen + react router v7. live at [saltyeg.com](https://saltyeg.com).
+- **[Project May](https://github.com/YoussefEltalyawy/Project-May)**: gives chemists a clean, standard safety data sheet pdf instead of fighting word. built it for my mom.
 
-I'm Talyawy a 17-year-old full-stack developer and designer building my path with pure drive, late nights, and the kind of ambition that doesn't fit in a school desk. I'm from **Giza, Egypt**, but my mind is always somewhere between design docs and code editors, chasing big ideas.
+more of my work at [talyawy.vercel.app](https://talyawy.vercel.app).
 
+## stack
 
-Whether it's working on my own projects like [Project May](https://github.com/YoussefEltalyawy/Project-May), or pitching local brands through my solo studio [**Talyawy.dev**](https://talyawy.vercel.app/), I'm all in.
+web: typescript, react, next.js, tailwind, postgres, prisma, supabase, shopify hydrogen
+native: rust, tauri, webview2, solidjs, swiftui
+design: figma, blender
 
----
+## contact
 
-### 🧠 What Drives Me?
-
-I’m building the future I wish I had — one where tech meets design, clarity meets emotion, and creativity isn't sacrificed for functionality.
-
-No fluff. No templates. Just solid work, bold vision, and the will to grow every single day.
-
----
-
-### 🔧 What I Work With
-- **Frontend:** Next.js · React · TypeScript · Tailwind CSS
-- **Backend:** Supabase · Prisma · PostgreSQL · REST
-- **Design:** Figma · Blender (still exploring 👀)
-- **Extras:** Auth with Kinde, Clerk, and Auth.js · UI Animations · Clean, component-driven architecture
-
----
-
-### 💡 What I'm Into
-- Turning vague ideas into real apps
-- Building clean, scalable systems that feel *right*
-- Working with creators, dreamers, and bold minds
-- Learning everything from app dev to philosophy
-
----
-
-### ⚡ Want to Connect?
-
-You don’t need a big pitch. If you vibe with what I do — let’s talk.
-
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white&style=for-the-badge)](https://wa.me/201149173309)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white&style=for-the-badge)](https://www.instagram.com/yousefeltalyawy/)
-
----
-
-### 🧭 TL;DR?
-
-**Young but deadly.** I design like an artist, code like an engineer, and dream like a founder.
-
-Let’s build something that matters. 🚀
+[talyawy@proton.me](mailto:talyawy@proton.me) · [instagram](https://www.instagram.com/yousefeltalyawy/) · [whatsapp](https://wa.me/201149173309)
